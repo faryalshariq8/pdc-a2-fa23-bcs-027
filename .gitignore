@@ -1,0 +1,18 @@
+model/
+*.pt
+kout/
+.stage/
+.kaggle-cfg/
+kaggle.json
+__pycache__/
+
+# Private credentials and local configuration
+.init-kaggle/
+.kaggle/
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+jenkins/build.sh.bak
