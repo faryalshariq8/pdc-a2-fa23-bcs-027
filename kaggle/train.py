@@ -231,6 +231,8 @@ def main():
 
     ck_dir = find_checkpoint_dir()
     world = ngpu
+    if ck_dir is None and EXPECTED_BATCH:
+        sys.exit(f"CHECKPOINT_NOT_MOUNTED: expected checkpoint for {EXPECTED_BATCH}")
     if ck_dir is None:
         log("MODE: first run (no checkpoint) - ImageNet ResNet-50 on all of train.txt")
         build_model(len(classes), True)            # download weights once, before spawning
