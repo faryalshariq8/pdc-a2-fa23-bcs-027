@@ -4,9 +4,9 @@
 set -euo pipefail
 
 ROLL="fa23-bcs-027"
-APP_URL="${APP_URL:-http://localhost:8000}"
-APP_PORT=8000
-CONTAINER="food101"
+APP_URL="${APP_URL:-http://localhost:8001}"
+APP_PORT=8001
+CONTAINER="food101-api"
 ACCELERATOR="${ACCELERATOR:-NvidiaTeslaT4}"    # T4 x2 - confirm with: kaggle kernels push --help
 KERNEL_TIMEOUT=43200                             # 12 hours
 export PATH="/opt/kaggle-venv/bin:$PATH"
